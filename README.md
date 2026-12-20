@@ -1,16 +1,15 @@
-## Hi there 👋
+### Olá, eu sou o Clayton 👋
 
-<!--
-**claytonsm/claytonsm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atuo com **Análise de Dados** e **Automação de Processos**, transformando rotinas operacionais em soluções escaláveis.
 
-Here are some ideas to get you started:
+#### 🛠️ Tecnologias e Ferramentas
+- **Automação & Dados:** Python (Pandas, Playwright, Streamlit), KNIME, PowerShell
+- **Microsoft Power Platform:** Power Automate, Power Apps, Power Pages, Power BI
+- **Mobile & Dev:** Flutter / Dart, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Em que estou trabalhando
+- Automações e integrações de dados em Python
+- Projetos pessoais em Flutter
+
+#### 📫 Contato
+- [LinkedIn](https://www.linkedin.com/in/claytonsm/)
